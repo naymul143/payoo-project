@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- daisyui cdn -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+
+    <!-- tailwind cdn  -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="payoo.png">
+    <title>Payoo Project</title>
+</head>
+
+<body class="bg-[#f4f5f7] h-[100vw] flex flex-col justify-center items-center">
+    <!-- login form  -->
+    <div class="h-[120px] w-[350px] bg-[url(./assets/bg.png)] bg-cover flex justify-center items-center">
+        <img src="assets/Group.png" alt="">
+
+    </div>
+    <form class="bg-white rounded-[10px] w-[400px] h-auto p-[30px]">
+        <div>
+            <label class="font-semibold" for="">Mobile Number
+            </label><br>
+            <input type="text" id="mobile-number" placeholder="Enter Your Number"
+                class="input bg-[#f4f5f7] mt-3 mb-3 rounded-[32px] focus:outline-none" />
+        </div>
+        <div>
+            <label class="font-semibold" for="">4 Digit Pin
+            </label><br>
+            <input type="text" id="pin-number" placeholder="Enter 4 Digit Pin"
+                class="input bg-[#f4f5f7] rounded-[32px] mt-3 focus:outline-none" />
+        </div>
+        <button id="login-btn" class="btn btn-primary rounded-[32px] mt-5 w-full">Login</button>
+    </form>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
